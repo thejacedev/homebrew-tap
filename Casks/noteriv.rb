@@ -1,6 +1,6 @@
 cask "noteriv" do
-  version "3.1.0"
-  sha256 "676dbf9de3e6b889842296d10942a3fb1808e04c13ad05775bc3cefdfc3173cd"
+  version "3.2.0"
+  sha256 "9b5f23941132a8183dcaaa5309a601699c9d6f9de46c94396056ac1aeccd8288"
 
   url "https://github.com/thejacedev/Noteriv/releases/download/v#{version}/Noteriv_#{version}_universal.dmg"
   name "Noteriv"
